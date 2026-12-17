@@ -1,0 +1,33 @@
+media:
+  input: assets
+  output: ./assets
+
+content:
+  - name: pages
+    label: Pagine del sito
+    path: .
+    filename: "{filename}.html"
+    type: file
+    view:
+      fields: [title]
+    fields:
+      - name: title
+        label: Titolo pagina
+        type: string
+        required: true
+      - name: body
+        label: Codice HTML
+        type: code
+        options:
+          language: html
+
+  - name: styles
+    label: Foglio di stile
+    path: styles.css
+    type: file
+    fields:
+      - name: body
+        label: CSS (styles.css)
+        type: code
+        options:
+          language: css
