@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contatti — Prima BI Studio · Franciacorta &amp; Brescia</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./index.html">Prima BI Studio</a>
+      <nav class="nav" aria-label="Navigazione principale">
+        <a href="./index.html">Home</a>
+        <a href="./studio.html">Lo Studio</a>
+        <a href="./servizi.html">Servizi</a>
+        <a href="./progetti.html">Progetti</a>
+        <a href="./contatti.html">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="block">
+      <div class="container">
+        <span class="eyebrow">Contatti · Franciacorta &amp; Brescia</span>
+        <h1>Parliamo del tuo progetto di casa.</h1>
+        <p class="lead">
+          Seguiamo interventi residenziali in Franciacorta e nell'area di Brescia con una selezione
+          mirata degli incarichi. Compila i dettagli principali per avviare una conversazione conoscitiva.
+        </p>
+
+        <form class="enquiry" action="#" method="post">
+          <label>
+            Nome e cognome
+            <input type="text" name="nome" required placeholder="Il tuo nome" />
+          </label>
+          <label>
+            Email o telefono
+            <input type="text" name="contatto" required placeholder="nome@esempio.it o +39..." />
+          </label>
+          <label>
+            Località e tipo di immobile
+            <input type="text" name="immobile" placeholder="Es. Erbusco — villa / appartamento" />
+          </label>
+          <label>
+            Fascia di investimento stimata (lavori, compensi, arredi, IVA)
+            <select name="budget">
+              <option value="">Seleziona una fascia indicativa</option>
+              <option value="40-60k">€40k–€60k</option>
+              <option value="60-100k">€60k–€100k</option>
+              <option value="100-150k">€100k–€150k</option>
+              <option value="150-200k">€150k–€200k</option>
+              <option value="200k+">€200k+</option>
+              <option value="undecided">Ancora da definire</option>
+            </select>
+          </label>
+          <label>
+            Tempistiche desiderate e descrizione della trasformazione
+            <textarea name="descrizione" rows="4" placeholder="Cosa vorresti trasformare e con quali tempistiche?"></textarea>
+          </label>
+          <button class="btn" type="submit">Richiedi una conversazione iniziale</button>
+          <p class="note">
+            Nota: su hosting statico l'invio del modulo verrà collegato a un servizio esterno o a un Worker dedicato con informativa privacy conforme.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Prima BI Studio · Franciacorta &amp; Brescia · La tua casa, seguita con cura.
+    </div>
+  </footer>
+</body>
+</html>
