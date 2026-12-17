@@ -3,18 +3,66 @@ media:
   output: ./assets
 
 content:
-  - name: pages
-    label: Pagine del sito
-    path: .
-    filename: "{filename}.html"
+  - name: home
+    label: Home (index.html)
+    path: index.html
     type: file
-    view:
-      fields: [title]
     fields:
-      - name: title
-        label: Titolo pagina
-        type: string
-        required: true
+      - name: body
+        label: Codice HTML
+        type: code
+        options:
+          language: html
+
+  - name: studio
+    label: Lo Studio (studio.html)
+    path: studio.html
+    type: file
+    fields:
+      - name: body
+        label: Codice HTML
+        type: code
+        options:
+          language: html
+
+  - name: servizi
+    label: Servizi (servizi.html)
+    path: servizi.html
+    type: file
+    fields:
+      - name: body
+        label: Codice HTML
+        type: code
+        options:
+          language: html
+
+  - name: progetti
+    label: Progetti (progetti.html)
+    path: progetti.html
+    type: file
+    fields:
+      - name: body
+        label: Codice HTML
+        type: code
+        options:
+          language: html
+
+  - name: faq
+    label: FAQ (faq.html)
+    path: faq.html
+    type: file
+    fields:
+      - name: body
+        label: Codice HTML
+        type: code
+        options:
+          language: html
+
+  - name: contatti
+    label: Contatti (contatti.html)
+    path: contatti.html
+    type: file
+    fields:
       - name: body
         label: Codice HTML
         type: code
@@ -22,7 +70,7 @@ content:
           language: html
 
   - name: styles
-    label: Foglio di stile
+    label: Foglio di stile (styles.css)
     path: styles.css
     type: file
     fields:
