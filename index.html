@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Prima BI Studio — Trasformazione casa in Franciacorta e Brescia</title>
+  <title>Prima BI Studio — La tua casa, seguita con cura · Franciacorta &amp; Brescia</title>
   <style>
     :root {
       --bg-cream: #f7eeeb;
@@ -16,41 +16,113 @@
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       background-color: var(--bg-cream);
       color: var(--ink-burgundy);
-      font-family: system-ui, -apple-system, sans-serif;
-      line-height: 1.5;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.55;
     }
 
-    .wrap {
-      max-width: 920px;
+    .container {
+      max-width: 1040px;
       margin: 0 auto;
-      padding: 48px 24px;
+      padding: 0 24px;
     }
 
-    .badge {
+    header.topbar {
+      border-bottom: 1px solid rgba(101, 20, 14, 0.16);
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      background-color: var(--bg-cream);
+      z-index: 10;
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--ink-burgundy);
+      font-size: 0.95rem;
+    }
+
+    nav.nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+    }
+
+    nav.nav a {
+      color: var(--ink-burgundy);
+      text-decoration: none;
+    }
+
+    nav.nav a:hover {
+      color: var(--accent-orange);
+    }
+
+    section.block {
+      padding: 64px 0;
+      border-bottom: 1px solid rgba(101, 20, 14, 0.12);
+    }
+
+    section.block:last-of-type {
+      border-bottom: none;
+    }
+
+    .eyebrow {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
       display: inline-block;
       background-color: var(--surface-blue);
       color: var(--ink-burgundy);
-      padding: 6px 12px;
+      padding: 5px 11px;
       border-radius: 999px;
-      font-size: 0.875rem;
+      margin-bottom: 18px;
       font-weight: 600;
-      margin-bottom: 20px;
     }
 
     h1 {
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      line-height: 1.08;
+      font-size: clamp(2.3rem, 5vw, 4rem);
+      line-height: 1.06;
       margin: 0 0 20px;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+      line-height: 1.15;
+      margin: 0 0 16px;
+      font-weight: 600;
     }
 
     p.lead {
-      font-size: 1.15rem;
-      max-width: 65ch;
+      font-size: 1.2rem;
+      max-width: 62ch;
       margin: 0 0 28px;
+    }
+
+    p {
+      max-width: 64ch;
+      margin: 0 0 14px;
     }
 
     .btn {
@@ -59,25 +131,28 @@
       color: var(--bg-cream);
       text-decoration: none;
       padding: 14px 24px;
-      border-radius: 8px;
+      border-radius: 6px;
+      font-family: system-ui, -apple-system, sans-serif;
       font-weight: 600;
+      border: none;
+      cursor: pointer;
     }
 
-    .grid {
+    .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 20px;
-      margin-top: 48px;
+      margin-top: 28px;
     }
 
     .card {
       background-color: var(--surface-blue);
       color: var(--ink-burgundy);
       padding: 24px;
-      border-radius: 12px;
+      border-radius: 10px;
     }
 
-    .card h2 {
+    .card h3 {
       margin: 0 0 10px;
       font-size: 1.2rem;
     }
@@ -86,37 +161,201 @@
       margin: 0;
       font-size: 0.98rem;
     }
+
+    form.enquiry {
+      display: grid;
+      gap: 16px;
+      max-width: 640px;
+      margin-top: 24px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(101, 20, 14, 0.35);
+      background-color: #fffaf8;
+      color: var(--ink-burgundy);
+      font-family: inherit;
+      font-size: 1rem;
+    }
+
+    .note {
+      font-size: 0.85rem;
+      opacity: 0.88;
+      margin-top: 8px;
+    }
+
+    footer {
+      padding: 36px 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(101, 20, 14, 0.16);
+    }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <span class="badge">Prima BI Studio · Franciacorta &amp; Brescia · Apertura 2027</span>
-    <h1>La tua casa, seguita con cura. Senza il caos del cantiere.</h1>
-    <p class="lead">
-      Tu prendi le decisioni che contano. Noi coordiniamo progettazione, pratiche quando applicabili,
-      lavori, interior design e arredi con un unico team e un numero volutamente limitato di progetti l'anno.
-    </p>
-    <a class="btn" href="#contatti">Parlaci del tuo progetto</a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">Prima BI Studio</a>
+      <nav class="nav" aria-label="Navigazione principale">
+        <a href="#soluzione">Servizi</a>
+        <a href="#approccio">Approccio</a>
+        <a href="#persone">Il Team</a>
+        <a href="#progetti">Progetti</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="grid" aria-label="Punti chiave">
-      <article class="card">
-        <h2>Un solo coordinamento</h2>
-        <p>Architettura, interior design e fornitura arredi pensati insieme dall'inizio alla consegna.</p>
-      </article>
-      <article class="card">
-        <h2>Pochi progetti all'anno</h2>
-        <p>Capacità limitata per seguire ogni casa con attenzione reale, senza rincorrere decine di referenti.</p>
-      </article>
-      <article class="card">
-        <h2>40+ anni nell'arredo</h2>
-        <p>Esperienza consolidata su cucine, arredi e fornitori affidabili nel territorio di Brescia e Franciacorta.</p>
-      </article>
+  <main id="top">
+    <!-- 01. Hero -->
+    <section class="block">
+      <div class="container">
+        <span class="eyebrow">Franciacorta &amp; Brescia · Progetti Residenziali 2027</span>
+        <h1>La tua casa, seguita con cura. Senza il caos del cantiere.</h1>
+        <p class="lead">
+          Tu prendi le decisioni che contano. Noi gestiamo architettura, coordinamento dei lavori,
+          interior design e arredi in un unico percorso integrato.
+        </p>
+        <a class="btn" href="#contatti">Parlaci della tua casa</a>
+      </div>
     </section>
 
-    <section id="contatti" style="margin-top: 48px;">
-      <h2>Contatti iniziali</h2>
-      <p>Progetti residenziali in Franciacorta, Brescia e dintorni — pagina in allestimento su <strong>primabi.studio</strong>.</p>
+    <!-- 02. Il problema -->
+    <section class="block">
+      <div class="container">
+        <span class="eyebrow">01 · Il problema</span>
+        <h2>Ristrutturare casa non dovrebbe diventare il tuo secondo lavoro.</h2>
+        <p>
+          Quando impresa, tecnico, progettista e rivenditori di arredi non dialogano tra loro,
+          il tempo si disperde tra preventivi disallineati, imprevisti e continue richieste di chiarimento.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03. La soluzione -->
+    <section id="soluzione" class="block">
+      <div class="container">
+        <span class="eyebrow">02 · La soluzione</span>
+        <h2>Un solo team. Una sola visione. Un solo referente.</h2>
+        <p>
+          Riuniamo progettazione architettonica, gestione delle pratiche quando applicabili, coordinamento
+          del cantiere, interior design e arredi su misura sotto un'unica regia.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Architettura &amp; Pratiche</h3>
+            <p>Impostazione progettuale, coordinamento tecnico e verifica delle procedure edilizie dove necessarie.</p>
+          </article>
+          <article class="card">
+            <h3>Interior &amp; Coordinamento</h3>
+            <p>Coesione di spazi, luci, materiali e tempi di cantiere lungo tutte le fasi di trasformazione.</p>
+          </article>
+          <article class="card">
+            <h3>Arredi &amp; Forniture</h3>
+            <p>Cucine, sistemi su misura e arredi selezionati con la solidità di oltre 40 anni di esperienza nel settore.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. L'approccio -->
+    <section id="approccio" class="block">
+      <div class="container">
+        <span class="eyebrow">03 · L'approccio</span>
+        <h2>Pochi progetti all'anno. Massima attenzione.</h2>
+        <p>
+          Limitiamo volutamente il numero di incarichi residenziali (intorno a 3 progetti completi l'anno)
+          per garantire presenza diretta, cura dei dettagli e tempi seguiti con rigore.
+        </p>
+      </div>
+    </section>
+
+    <!-- 05. Le persone -->
+    <section id="persone" class="block">
+      <div class="container">
+        <span class="eyebrow">04 · Il team</span>
+        <h2>Competenze unite, con oltre 40 anni nell'arredo.</h2>
+        <p>
+          Architetto, interior designer e specialista dell'arredo lavorano fianco a fianco fin dal primo
+          sopralluogo, unendo visione progettuale e conoscenza concreta di materiali e fornitori sul territorio.
+        </p>
+      </div>
+    </section>
+
+    <!-- 06. Progetti selezionati -->
+    <section id="progetti" class="block">
+      <div class="container">
+        <span class="eyebrow">05 · Progetti selezionati</span>
+        <h2>Esperienze reali, realizzazioni e concept di studio.</h2>
+        <p>
+          Stiamo preparando le schede dei progetti completati, delle esperienze professionali pregresse
+          e dei concept dedicati alle residenze di Franciacorta e Brescia.
+        </p>
+      </div>
+    </section>
+
+    <!-- 07. Invito finale e qualificazione -->
+    <section id="contatti" class="block">
+      <div class="container">
+        <span class="eyebrow">06 · Conversazione iniziale</span>
+        <h2>Questo deve essere il posto giusto.</h2>
+        <p>
+          Raccontaci la tua abitazione in Franciacorta o nell'area di Brescia: il primo passo è una
+          conversazione conoscitiva, seguita da valutazione di fattibilità dove appropriato.
+        </p>
+
+        <form class="enquiry" action="#" method="post">
+          <label>
+            Nome e cognome
+            <input type="text" name="nome" required placeholder="Il tuo nome" />
+          </label>
+          <label>
+            Email o telefono
+            <input type="text" name="contatto" required placeholder="nome@esempio.it o +39..." />
+          </label>
+          <label>
+            Località e tipo di immobile
+            <input type="text" name="immobile" placeholder="Es. Erbusco — villa / appartamento" />
+          </label>
+          <label>
+            Fascia di investimento stimata (lavori, compensi, arredi, IVA)
+            <select name="budget">
+              <option value="">Seleziona una fascia indicativa</option>
+              <option value="40-60k">€40k–€60k</option>
+              <option value="60-100k">€60k–€100k</option>
+              <option value="100-150k">€100k–€150k</option>
+              <option value="150-200k">€150k–€200k</option>
+              <option value="200k+">€200k+</option>
+              <option value="undecided">Ancora da definire</option>
+            </select>
+          </label>
+          <label>
+            Tempistiche desiderate e descrizione della trasformazione
+            <textarea name="descrizione" rows="4" placeholder="Cosa vorresti trasformare e con quali tempistiche?"></textarea>
+          </label>
+          <button class="btn" type="submit">Richiedi una conversazione iniziale</button>
+          <p class="note">
+            Nota: su hosting statico l'invio del modulo verrà collegato a un servizio esterno o a un Worker dedicato con informativa privacy conforme.
+          </p>
+        </form>
+      </div>
     </section>
   </main>
+
+  <footer>
+    <div class="container">
+      Prima BI Studio · Franciacorta &amp; Brescia · La tua casa, seguita con cura.
+    </div>
+  </footer>
 </body>
 </html>
